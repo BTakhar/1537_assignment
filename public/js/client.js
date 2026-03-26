@@ -1,15 +1,29 @@
 
 console.log("client.js loaded.");
 
-//ajax get request
-function getData() {
-    fetch('/data')   // calls your backend
+window.onload = function() {
+    loadHtmlSnippet();
+    loadJsonData();
+};
+
+function loadHtmlSnippet() {
+    fetch('/ajax-html')
+        .then(response => response.text())
+        .then(html => {
+            document.getElementById('html-destination').innerHTML = html;
+        });
+}
+
+function loadJsonData() {
+    fetch('/ajax-json')
         .then(response => response.json())
         .then(data => {
-            document.getElementById('output').innerHTML =
-                data.message + "<br>Time: " + data.time;
-        })
-        .catch(error => {
-            console.error('Error:', error);
+            let container = document.getElementById('json-destination');
+            let list = '<ul>';
+            data.forEach(item => {
+                list += `<li>${item.name} (${item.year}) - Box Office: ${item.boxOffice}, Score: ${item.rtScore}, Dir: ${item.director}</li>`;
+            });
+            list += '</ul>';
+            container.innerHTML = list;
         });
 }

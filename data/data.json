@@ -1,0 +1,12 @@
+[
+    {"name": "Transformers", "year": 2007, "boxOffice": "$709M", "rtScore": "57%", "director": "Michael Bay"},
+    {"name": "ROTF", "year": 2009, "boxOffice": "$836M", "rtScore": "20%", "director": "Michael Bay"},
+    {"name": "DOTM", "year": 2011, "boxOffice": "$1.12B", "rtScore": "35%", "director": "Michael Bay"},
+    {"name": "AOE", "year": 2014, "boxOffice": "$1.10B", "rtScore": "17%", "director": "Michael Bay"},
+    {"name": "The Last Knight", "year": 2017, "boxOffice": "$605M", "rtScore": "16%", "director": "Michael Bay"},
+    {"name": "Bumblebee", "year": 2018, "boxOffice": "$468M", "rtScore": "90%", "director": "Travis Knight"},
+    {"name": "Rise of the Beasts", "year": 2023, "boxOffice": "$439M", "rtScore": "52%", "director": "Steven Caple Jr."},
+    {"name": "TF One", "year": 2024, "boxOffice": "TBD", "rtScore": "89%", "director": "Josh Cooley"},
+    {"name": "Movie 9", "year": 2026, "boxOffice": "N/A", "rtScore": "N/A", "director": "Unknown"},
+    {"name": "Movie 10", "year": 2027, "boxOffice": "N/A", "rtScore": "N/A", "director": "Unknown"}
+]
